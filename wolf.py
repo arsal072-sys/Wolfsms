@@ -262,7 +262,7 @@ def format_message(row):
             f"💬 <b>Message Content</b>\n"
             f"<i>{safe_message}</i>\n"
             "━━━━━━━━━━━━━━━━━━━\n"
-            "⚡ <b>POWERED BY @Queenansari072</b>"
+            "⚡ <b>POWERED BY @Panelking072</b>"
         )
         
         return formatted
